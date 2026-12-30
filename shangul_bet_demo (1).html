@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+<title>Shàñgúl Bet | Sports & Entertainment</title>
+<style>
+:root{--bg:#090a0c;--panel:#141519;--panel2:#1b1d22;--gold:#d9ad52;--gold2:#f2d48d;--muted:#a6a7ad;--white:#f7f5ef;--line:#2a2c31}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button{font:inherit;cursor:pointer}.shell{max-width:1080px;margin:auto;padding:0 16px 90px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);gap:12px}
+.brand{display:flex;align-items:center;gap:10px}.brand svg{width:48px;height:48px}.brand-name{font-weight:900;letter-spacing:.09em;font-size:17px}.tag{font-size:10px;letter-spacing:.2em;color:var(--gold)}
+.actions{display:flex;gap:8px;align-items:center}.pill,.lang{border:1px solid #48402f;background:#171613;color:var(--gold2);padding:8px 12px;border-radius:999px}
+.hero{margin:24px 0 18px;padding:26px;border:1px solid #514127;border-radius:22px;background:radial-gradient(circle at 85% 15%,#59421c66,transparent 34%),linear-gradient(125deg,#171717,#101114 70%);display:grid;grid-template-columns:1.4fr .6fr;gap:18px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:.18em;font-size:11px}.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.05;margin:10px 0}.hero p{color:#c3c1ba;max-width:560px}.hero-mark{display:flex;justify-content:center}.hero-mark svg{width:min(100%,190px);filter:drop-shadow(0 10px 25px #d9ad5230)}
+.notice{border:1px solid #6c552c;background:#241d10;color:#f0d9a7;padding:11px 14px;border-radius:12px;font-size:12px;margin:16px 0 22px}
+.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0 14px}.tab{white-space:nowrap;background:var(--panel);color:#c6c6c8;border:1px solid var(--line);border-radius:12px;padding:10px 14px}.tab.active{background:#342817;color:var(--gold2);border-color:#85652e}
+h2{font-size:21px;margin:8px 0 4px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}.matchtop{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.teams{display:flex;justify-content:space-between;align-items:center;margin:15px 0;font-weight:800}.vs{color:var(--gold);font-size:12px}.meta{color:var(--muted);font-size:12px}.stat{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}.stat:last-child{border:0}
+.feature{display:flex;align-items:center;gap:14px}.feature-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#322719;color:var(--gold);font-size:24px;flex:none}
+.gamegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.game{min-height:130px;background:linear-gradient(145deg,#262018,#141519);border:1px solid #54452d;border-radius:15px;padding:15px}.game b{display:block;margin-top:12px}.muted{color:var(--muted)}
+.profile{display:flex;gap:14px;align-items:center}.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#332719;color:var(--gold);font-size:25px}
+footer{border-top:1px solid var(--line);margin-top:28px;padding:20px 0;color:var(--muted);font-size:12px;text-align:center}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#101114ed;border-top:1px solid var(--line);display:flex;justify-content:center;gap:clamp(12px,5vw,48px);padding:10px;backdrop-filter:blur(12px)}.bottom button{background:none;border:0;color:#b9b9bc;font-size:11px}.bottom button span{display:block;font-size:19px}
+.hidden{display:none!important}
+@media(max-width:650px){.hero{grid-template-columns:1fr;padding:21px}.hero-mark{display:none}.grid{grid-template-columns:1fr}.gamegrid{grid-template-columns:1fr}.brand-name{font-size:14px}.shell{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 100 100" role="img" aria-label="Lion and football emblem">
+   <path d="M50 5 61 13 76 11 80 25 93 35 86 49 91 64 76 72 70 88 54 84 43 94 32 82 17 81 16 65 5 54 13 40 9 26 25 21 34 8Z" fill="#d9ad52"/>
+   <path d="M50 16 61 23 75 22 72 38 84 48 72 59 74 76 57 72 48 85 38 71 23 75 26 58 14 48 27 37 24 23 40 26Z" fill="#101114"/>
+   <path d="M37 35 43 29 50 34 57 29 64 36 60 43 64 51 57 58 50 55 43 58 36 51 40 43Z" fill="#d9ad52"/>
+   <circle cx="50" cy="68" r="13" fill="#f4e7c4" stroke="#d9ad52" stroke-width="2"/>
+   <path d="m50 60 5 4-2 6h-6l-2-6Zm-8 5-4 4 3 5 6-2m13-7 4 4-3 5-6-2m-6 6v5" fill="none" stroke="#28231a" stroke-width="2"/>
+  </svg>
+  <div><div class="brand-name">SHÀÑGÚL BET</div><div class="tag">SPORTS • CULTURE • DIGITAL</div></div>
+ </div>
+ <div class="actions"><button class="lang" id="langBtn">አማ</button><span class="pill">DEMO</span></div>
+</header>
+<section class="hero">
+ <div><div class="eyebrow" data-en="THE GAME. THE COMMUNITY. THE PASSION." data-am="ጨዋታ። ማህበረሰብ። ፍቅር።">THE GAME. THE COMMUNITY. THE PASSION.</div>
+ <h1 data-en="Welcome to Shàñgúl Bet" data-am="ወደ ሻንጉል ቤት እንኳን በደህና መጡ">Welcome to Shàñgúl Bet</h1>
+ <p data-en="A premium home for football fixtures, match information and sports entertainment." data-am="ለእግር ኳስ መርሃ ግብሮች፣ የጨዋታ መረጃዎች እና የስፖርት መዝናኛ የተዘጋጀ መድረክ።">A premium home for football fixtures, match information and sports entertainment.</p>
+ </div>
+ <div class="hero-mark">
+  <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#d9ad52"/><path d="M50 12 63 23 79 20 76 39 88 51 73 63 76 81 57 76 48 91 37 75 19 79 24 60 11 49 27 37 23 20 41 24Z" fill="#171717"/><path d="M36 39 43 32 50 37 57 32 65 40 60 48 64 56 57 63 50 59 43 63 36 56 40 48Z" fill="#d9ad52"/><circle cx="50" cy="72" r="12" fill="#f7f0df"/><path d="m50 65 5 4-2 6h-6l-2-6Zm-8 5-4 4 3 5 6-2m13-7 4 4-3 5-6-2" fill="none" stroke="#171717" stroke-width="2"/></svg>
+ </div>
+</section>
+<div class="notice" data-en="DEMO ONLY — No real-money betting, deposits, withdrawals, cash prizes or wagering. All match information below is illustrative." data-am="ለሙከራ ብቻ — በእውነተኛ ገንዘብ ውርርድ፣ ተቀማጭ፣ ማውጣት ወይም የገንዘብ ሽልማት የለም። ከታች ያለው መረጃ ለምሳሌ ብቻ ነው።">DEMO ONLY — No real-money betting, deposits, withdrawals, cash prizes or wagering. All match information below is illustrative.</div>
+<nav class="tabs">
+ <button class="tab active" data-page="home" data-en="Home" data-am="መነሻ">Home</button>
+ <button class="tab" data-page="sports" data-en="Sports" data-am="ስፖርት">Sports</button>
+ <button class="tab" data-page="stats" data-en="Statistics" data-am="ስታቲስቲክስ">Statistics</button>
+ <button class="tab" data-page="games" data-en="Game concepts" data-am="የጨዋታ ንድፎች">Game concepts</button>
+ <button class="tab" data-page="account" data-en="My account" data-am="መለያዬ">My account</button>
+</nav>
+<main>
+<section id="home">
+ <h2 data-en="Featured fixtures" data-am="የተመረጡ ጨዋታዎች">Featured fixtures</h2><p class="sub" data-en="Illustrative sample matches — not live fixtures." data-am="ለምሳሌ የተዘጋጁ ጨዋታዎች — ቀጥታ መርሃ ግብሮች አይደሉም።">Illustrative sample matches — not live fixtures.</p>
+ <div class="grid">
+  <article class="card"><div class="matchtop"><span>ENGLAND • SAMPLE</span><span>18:00</span></div><div class="teams"><span>Arsenal</span><span class="vs">VS</span><span>Chelsea</span></div><div class="meta">Sample fixture • Date to be confirmed</div></article>
+  <article class="card"><div class="matchtop"><span>SPAIN • SAMPLE</span><span>20:30</span></div><div class="teams"><span>Real Madrid</span><span class="vs">VS</span><span>Barcelona</span></div><div class="meta">Sample fixture • Date to be confirmed</div></article>
+ </div>
+ <h2 style="margin-top:24px" data-en="Explore Shàñgúl Bet" data-am="ሻንጉል ቤትን ይመልከቱ">Explore Shàñgúl Bet</h2>
+ <div class="grid">
+  <div class="card feature"><div class="feature-icon">⚽</div><div><b data-en="Football centre" data-am="የእግር ኳስ ማዕከል">Football centre</b><div class="meta" data-en="Fixtures, results and team news" data-am="መርሃ ግብሮች፣ ውጤቶች እና የቡድን ዜና">Fixtures, results and team news</div></div></div>
+  <div class="card feature"><div class="feature-icon">📊</div><div><b data-en="Match insights" data-am="የጨዋታ ትንተና">Match insights</b><div class="meta" data-en="Illustrative team statistics" data-am="ለምሳሌ የቡድን ስታቲስቲክስ">Illustrative team statistics</div></div></div>
+ </div>
+</section>
+<section id="sports" class="hidden"><h2 data-en="Sports centre" data-am="የስፖርት ማዕከል">Sports centre</h2><p class="sub" data-en="Sample fixtures for layout testing. Live data is not connected." data-am="ለዲዛይን ሙከራ የተዘጋጁ መርሃ ግብሮች። ቀጥታ መረጃ አልተገናኘም።">Sample fixtures for layout testing. Live data is not connected.</p><div class="grid"><div class="card"><b>⚽ Arsenal — Chelsea</b><p class="meta">Sample • England</p><div class="meta">Match preview coming soon</div></div><div class="card"><b>⚽ Real Madrid — Barcelona</b><p class="meta">Sample • Spain</p><div class="meta">Match preview coming soon</div></div><div class="card"><b>⚽ Bayern — Dortmund</b><p class="meta">Sample • Germany</p><div class="meta">Match preview coming soon</div></div><div class="card"><b>⚽ Inter — Milan</b><p class="meta">Sample • Italy</p><div class="meta">Match preview coming soon</div></div></div></section>
+<section id="stats" class="hidden"><h2 data-en="Match statistics" data-am="የጨዋታ ስታቲስቲክስ">Match statistics</h2><p class="sub" data-en="Fictional sample data used only to demonstrate the interface." data-am="የበይነገጹን አሰራር ለማሳየት ብቻ የተዘጋጀ ምናባዊ መረጃ።">Fictional sample data used only to demonstrate the interface.</p><div class="card"><div class="matchtop"><span>ARSENAL</span><span>CHELSEA</span></div><div class="stat"><span>Possession</span><b>55% — 45%</b></div><div class="stat"><span>Shots</span><b>12 — 9</b></div><div class="stat"><span>Shots on target</span><b>5 — 3</b></div><div class="stat"><span>Corners</span><b>6 — 4</b></div><div class="stat"><span>Pass accuracy</span><b>88% — 84%</b></div></div></section>
+<section id="games" class="hidden"><h2 data-en="Entertainment concepts" data-am="የመዝናኛ ንድፎች">Entertainment concepts</h2><p class="sub" data-en="Visual concepts only. No wagering, prizes or redeemable points." data-am="የእይታ ንድፎች ብቻ። ውርርድ፣ ሽልማት ወይም ወደ ገንዘብ የሚቀየር ነጥብ የለም።">Visual concepts only. No wagering, prizes or redeemable points.</p><div class="gamegrid"><div class="game">🎰<b>Slot-style design</b><span class="meta">Interface concept</span></div><div class="game">🎡<b>Roulette design</b><span class="meta">Interface concept</span></div><div class="game">🂡<b>Card game design</b><span class="meta">Interface concept</span></div></div></section>
+<section id="account" class="hidden"><h2 data-en="My account" data-am="መለያዬ">My account</h2><p class="sub" data-en="A sample profile screen. No personal information is collected." data-am="የመለያ ምሳሌ ገጽ። የግል መረጃ አይሰበሰብም።">A sample profile screen. No personal information is collected.</p><div class="card profile"><div class="avatar">♟</div><div><b>Guest visitor</b><div class="meta">Demo account • Not registered</div></div></div><div class="card" style="margin-top:12px"><div class="stat"><span>Language</span><b id="langName">English</b></div><div class="stat"><span>Account status</span><b>Demo only</b></div><div class="stat"><span>Wallet</span><b>Disabled</b></div></div></section>
+</main>
+<footer>© 2026 Shàñgúl Bet • Sports information & entertainment prototype<br>Demo only. Not a betting service. No real-money transactions.</footer>
+</div>
+<nav class="bottom"><button data-goto="home"><span>⌂</span><i data-en="Home" data-am="መነሻ">Home</i></button><button data-goto="sports"><span>⚽</span><i data-en="Sports" data-am="ስፖርት">Sports</i></button><button data-goto="stats"><span>▥</span><i data-en="Stats" data-am="ስታት">Stats</i></button><button data-goto="games"><span>♧</span><i data-en="Games" data-am="ጨዋታ">Games</i></button><button data-goto="account"><span>♙</span><i data-en="Account" data-am="መለያ">Account</i></button></nav>
+<script>
+let language='en';
+const pages=['home','sports','stats','games','account'];
+function showPage(p){pages.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==p));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.page===p));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.goto)));
+document.getElementById('langBtn').addEventListener('click',()=>{language=language==='en'?'am':'en';document.documentElement.lang=language;document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[language];});document.getElementById('langBtn').textContent=language==='en'?'አማ':'EN';document.getElementById('langName').textContent=language==='en'?'English':'አማርኛ';});
+</script>
+</body></html>
